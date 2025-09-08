@@ -9,11 +9,11 @@ interface WalletProviderProps {
 }
 
 export function WalletProvider({ children }: WalletProviderProps) {
-  // Movement Mainnet configuration
+  // Movement Testnet configuration
   // Transactions will use their own config based on the connected network
   const aptosConfig = new AptosConfig({
-    network: Network.MAINNET,
-    fullnode: "https://full.mainnet.movementinfra.xyz/v1",
+    network: Network.TESTNET,
+    fullnode: "https://full.testnet.movementinfra.xyz/v1",
   });
   
   return (

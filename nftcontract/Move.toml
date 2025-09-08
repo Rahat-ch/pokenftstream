@@ -1,0 +1,22 @@
+[package]
+name = "pokenft"
+version = "1.0.0"
+authors = []
+
+[addresses]
+testnft = "0x4ccc6ebb51469ab613df4d7dc35b5e155e9f9068d08070e04e66806465ac67f8"
+aptos_token_objects = "0x4"
+
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/movementlabsxyz/aptos-core.git"
+rev = "movement"
+subdir = "aptos-move/framework/aptos-framework"
+
+[dependencies.AptosTokenObjects]
+git = "https://github.com/movementlabsxyz/aptos-core.git"
+rev = "movement"
+subdir = "aptos-move/framework/aptos-token-objects"
+
+[dev-dependencies]
